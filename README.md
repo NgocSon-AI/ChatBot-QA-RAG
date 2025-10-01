@@ -1,4 +1,4 @@
-# RAG-QA-APP
+# CHATBOT-QA-RAG
 
 ## 🚀 Settings
 
